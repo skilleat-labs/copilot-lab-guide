@@ -8,6 +8,7 @@
 | 바뀌기 전과 뒤의 표를 맞대 봐야 한다 | [Excel 두 표 비교하기](excel-compare.md) | Copilot 채팅 |
 | 회사 양식에 내용을 채워야 한다 | [Word 양식 채우기](word-fill.md) | Word |
 | 기준 문서와 다른 곳, 빠진 곳을 찾아야 한다 | [문서 두 개 대조하기](doc-compare.md) | Copilot 채팅 |
+| 문서를 보고 장표로 바꿔야 한다 | [PowerPoint 보고 장표 만들기](ppt-report.md) | PowerPoint |
 | 회의에 늦게 들어갔다 | [Teams 늦은 회의 따라잡기](teams-catchup.md) | Teams |
 
 연습 파일의 회사와 사람, 숫자는 모두 가상입니다.

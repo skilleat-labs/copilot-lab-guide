@@ -1,6 +1,7 @@
 site_name: Copilot 실습 가이드
 site_description: 업무를 Copilot과 하는 법
 site_author: 스킬잇 김누리
+site_url: https://skilleat-labs.github.io/copilot-lab-guide/
 edit_uri: ""
 
 theme:
@@ -34,12 +35,13 @@ nav:
       - Excel 두 표 비교하기: cards/excel-compare.md
       - Word 양식 채우기: cards/word-fill.md
       - 문서 두 개 대조하기: cards/doc-compare.md
+      - PowerPoint 보고 장표 만들기: cards/ppt-report.md
       - Teams 늦은 회의 따라잡기: cards/teams-catchup.md
   - 업무별 문안: prompts.md
   - 자주 묻는 질문: faq.md
   - 과정:
       - 과정 목록: courses/index.md
-      - 문서와 데이터 (예시): courses/docs-and-data.md
+      - 문서와 데이터: courses/docs-and-data.md
 
 markdown_extensions:
   - admonition
@@ -48,6 +50,7 @@ markdown_extensions:
   - pymdownx.superfences
   - toc:
       permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
 
 validation:
   links:

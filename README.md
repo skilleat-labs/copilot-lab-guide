@@ -4,4 +4,4 @@
 
 로컬에서 보기: `mkdocs serve` / 검사: `mkdocs build --strict`
 
-아직 GitHub에 올리지 않은 견본이다. 공개 전에 고객사 이름과 실제 데이터가 없는지 확인한다.
+main에 push하면 GitHub Actions가 사이트를 올린다. push 전에 고객사 이름과 실제 데이터가 없는지 확인한다.
