@@ -1,0 +1,21 @@
+# 자주 묻는 질문
+
+## 휴대폰에서도 되나요?
+네. Copilot 앱, Outlook, Teams 모두 휴대폰 앱이 있습니다. 다만 PC보다 쓸 수 있는 기능이 적을 수 있습니다. 회의 중 Copilot이 휴대폰에서 되는지는 아직 확인하지 못했습니다. 회사 정책으로 막혀 있을 수도 있습니다.
+
+참고: [Welcome to Copilot in Microsoft Teams (Microsoft Support)](https://support.microsoft.com/en-US/teams/meetings-events/welcome-to-copilot-in-microsoft-teams)
+
+## 프롬프트 예약이 없어지나요?
+예전 방식은 2026년 12월 31일 뒤로 실행되지 않습니다. 대신 Copilot 앱 안의 새 예약 기능으로 바뀝니다. 예전에 만든 예약은 저절로 옮겨지지 않아 새로 만들어야 합니다.
+
+참고: [Manage Scheduled Prompts for Microsoft Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)
+
+## 내가 넣은 내용으로 모델을 가르치나요?
+아닙니다. 문안, 답, Copilot이 찾아 읽은 업무 자료는 기반 모델 학습에 쓰이지 않습니다. 다만 대화는 기록되고 보존됩니다.
+
+참고: [Data, Privacy, and Security for Microsoft 365 Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)
+
+## 다른 사람이 만든 회의도 준비시킬 수 있나요?
+네. 초대받은 회의에서도 됩니다.
+
+마지막으로 고친 날: 2026-12-10

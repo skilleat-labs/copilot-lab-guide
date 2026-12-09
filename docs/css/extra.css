@@ -1,0 +1,4 @@
+/* 문안 상자: 긴 문장이 옆으로 밀리지 않고 줄바꿈되게 */
+.md-typeset pre > code { white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; font-family: inherit; font-size: .78rem; line-height: 1.7; }
+.md-typeset { word-break: keep-all; }
+.md-typeset table:not([class]) th { white-space: nowrap; }

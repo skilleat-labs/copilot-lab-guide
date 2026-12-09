@@ -1,0 +1,54 @@
+site_name: Copilot 실습 가이드
+site_description: 업무를 Copilot과 하는 법
+site_author: 스킬잇 김누리
+edit_uri: ""
+
+theme:
+  name: material
+  language: ko
+  font: false
+  palette:
+    primary: blue
+    accent: blue
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - css/extra.css
+
+nav:
+  - 홈: index.md
+  - 시작하기:
+      - 네 가지만 알면 됩니다: start/index.md
+      - 화면 이름표: start/screens.md
+  - 실습 카드:
+      - 카드 목록: cards/index.md
+      - Excel 표 정리하기: cards/excel-clean.md
+      - Excel 두 표 비교하기: cards/excel-compare.md
+      - Word 양식 채우기: cards/word-fill.md
+      - 문서 두 개 대조하기: cards/doc-compare.md
+      - Teams 늦은 회의 따라잡기: cards/teams-catchup.md
+  - 업무별 문안: prompts.md
+  - 자주 묻는 질문: faq.md
+  - 과정:
+      - 과정 목록: courses/index.md
+      - 문서와 데이터 (예시): courses/docs-and-data.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+validation:
+  links:
+    anchors: warn
