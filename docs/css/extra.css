@@ -1,4 +1,6 @@
 /* 문안 상자: 긴 문장이 옆으로 밀리지 않고 줄바꿈되게 */
-.md-typeset pre > code { white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; font-family: inherit; font-size: .78rem; line-height: 1.7; }
+.md-typeset pre > code { white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; font-family: var(--md-text-font-family), -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif !important; padding-right: 3em !important; font-size: .78rem; line-height: 1.7; }
 .md-typeset { word-break: keep-all; }
 .md-typeset table:not([class]) th { white-space: nowrap; }
+.md-typeset h1 { color: var(--md-default-fg-color); font-weight: 700; }
+.md-typeset h2 { font-weight: 600; }
