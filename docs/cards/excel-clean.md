@@ -9,7 +9,7 @@
 
 ## 해 보기
 ### 1-1. 먼저 묻기
-연습 파일을 Excel에서 열고 [Copilot을 엽니다](../start/screens.md). 아직 고치지 않습니다.
+[OneDrive에 올린](onedrive-upload.md) 연습 파일을 열고 [Copilot을 엽니다](../start/screens.md). 아직 고치지 않습니다.
 
 ``` text
 '설계BOM_변경전' 시트에서 정리가 필요한 곳을 모두 찾아 알려 줘. 중복된 품번, 단위 표기가 다른 것, 숫자가 글자로 저장된 칸을 구분해서. 아직 아무것도 바꾸지 마.

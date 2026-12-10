@@ -4,6 +4,7 @@
 
 | 이럴 때 | 카드 | 앱 |
 |---|---|---|
+| 실습 파일을 받아 준비해야 한다 | [파일 받아서 OneDrive에 올리기](onedrive-upload.md) | OneDrive |
 | 표에 중복과 잘못된 단위가 섞여 있다 | [표 정리하기](excel-clean.md) | Excel |
 | 이 파일에서 늘 같은 규칙을 지키게 하고 싶다 | [파일에 규칙 넣기](excel-rules.md) | Excel |
 | 바뀌기 전과 뒤를 맞대 봐야 한다 | [두 시트 비교하기](excel-compare.md) | Excel |
