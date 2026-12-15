@@ -6,7 +6,7 @@
 참고: [Welcome to Copilot in Microsoft Teams (Microsoft Support)](https://support.microsoft.com/en-US/teams/meetings-events/welcome-to-copilot-in-microsoft-teams)
 
 ## 프롬프트 예약이 없어지나요?
-예전 방식은 2026년 12월 31일 뒤로 실행되지 않습니다. 대신 Copilot 앱 안의 새 예약 기능으로 바뀝니다. 예전에 만든 예약은 저절로 옮겨지지 않아 새로 만들어야 합니다.
+없어지지 않고 '예약된 작업'으로 바뀝니다. Copilot 앱 왼쪽의 작업 아이콘 > 「예약됨」에서 관리합니다. 예전 방식으로 만든 예약은 2027년 1월 25일 뒤로 실행되지 않고 저절로 옮겨지지도 않으니, 그 전에 새로 만듭니다. 쓰는 법은 [아침 브리핑 받기](cards/morning-brief.md#예약해-두기)에 있습니다.
 
 참고: [Manage Scheduled Prompts for Microsoft Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)
 
