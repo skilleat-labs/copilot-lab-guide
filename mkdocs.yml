@@ -28,6 +28,7 @@ nav:
   - 홈: index.md
   - 시작하기:
       - 네 가지만 알면 됩니다: start/index.md
+      - 처음 써 볼 때 해 볼 것: start/try.md
       - 앱마다 이렇게 움직입니다: start/apps.md
       - 화면 이름표: start/screens.md
   - 실습 카드:
@@ -45,12 +46,22 @@ nav:
       - PowerPoint:
           - 보고 장표 만들기: cards/ppt-report.md
           - 보고 전에 점검받기: cards/ppt-review.md
+      - 하루 시작:
+          - 아침 브리핑 받기: cards/morning-brief.md
+          - 흩어진 자료 한 번에 찾기: cards/find-files.md
       - Teams:
+          - 다가오는 회의 준비하기: cards/meeting-prep.md
+          - 영어 회의 정리하기: cards/meeting-recap.md
           - 늦은 회의 따라잡기: cards/teams-catchup.md
+      - Outlook:
+          - 긴 메일의 경과와 요청 파악하기: cards/mail-thread.md
+          - 회신 메일 쓰고 점검받기: cards/mail-reply.md
+          - 클래식 Outlook에서 하는 법: cards/outlook-classic.md
   - 업무별 문안: prompts.md
   - 자주 묻는 질문: faq.md
   - 과정:
       - 과정 목록: courses/index.md
+      - 회의와 메일: courses/meetings-and-mail.md
       - 문서와 데이터: courses/docs-and-data.md
 
 markdown_extensions:
