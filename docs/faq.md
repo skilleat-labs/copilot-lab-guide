@@ -15,7 +15,12 @@
 
 참고: [Data, Privacy, and Security for Microsoft 365 Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)
 
+## 방금 올린 파일을 Copilot이 못 찾아요
+Copilot은 미리 만들어 둔 색인으로 파일을 찾습니다. 내 OneDrive와 메일은 거의 바로 색인되지만, 팀 사이트에 새로 올린 문서는 하루쯤 걸릴 수 있습니다. 급하면 입력창의 + 로 파일을 직접 올리거나 / 로 파일을 골라 짚어 줍니다.
+
+참고: [Semantic indexing for Microsoft 365 Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/microsoftsearch/semantic-index-for-copilot)
+
 ## 다른 사람이 만든 회의도 준비시킬 수 있나요?
 네. 초대받은 회의에서도 됩니다.
 
-마지막으로 고친 날: 2026-12-10
+마지막으로 고친 날: 2026-12-15
