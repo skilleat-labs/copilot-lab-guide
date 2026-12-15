@@ -56,7 +56,7 @@
 **볼 곳** 출처가 고른 파일 하나로 모입니다. 목록이 안 뜨면 파일 이름을 직접 적습니다.
 
 ## 내 지침을 적고 차이를 보기
-1. Copilot 앱 오른쪽 위 「…」 > 설정 > 개인 설정 > 사용자 지정 지침 > 지침 편집을 엽니다.
+1. Copilot 앱 오른쪽 위 「…」 > 설정(화면에 따라 채팅 설정) > 개인 설정 > 사용자 지정 지침 > 지침 편집을 엽니다.
 2. 아래 예를 내 직무에 맞게 바꿔 적고 저장합니다.
 
     ``` text
@@ -72,7 +72,7 @@
     이번 주에 나에게 온 요청 정리해 줘
     ```
 
-**볼 곳** 말하지 않았는데 결론부터, 표로, 출처와 함께 나옵니다. 지침에는 개인정보, 고객사 기밀, 미공개 경영 정보를 적지 않습니다.
+**볼 곳** 말하지 않았는데 결론부터, 표로, 출처와 함께 나옵니다. 직무별 예시와 고치는 법은 [지침 예시](instructions.md)에 있습니다. 지침에는 개인정보, 고객사 기밀, 미공개 경영 정보를 적지 않습니다.
 
 ---
 참고: [Customize how Microsoft 365 Copilot responds to you (Microsoft Support)](https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you)

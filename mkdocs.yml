@@ -29,6 +29,7 @@ nav:
   - 시작하기:
       - 네 가지만 알면 됩니다: start/index.md
       - 처음 써 볼 때 해 볼 것: start/try.md
+      - 지침 예시: start/instructions.md
       - 화면 이름표: start/screens.md
   - 실습 카드:
       - 카드 목록: cards/index.md
