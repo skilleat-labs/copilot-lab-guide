@@ -45,7 +45,7 @@ nav:
           - 긴 메일의 경과와 요청 파악하기: cards/mail-thread.md
           - 회신 메일 쓰고 점검받기: cards/mail-reply.md
           - 클래식 Outlook에서 하는 법: cards/outlook-classic.md
-  - 업무별 문안: prompts.md
+  - 업무별 프롬프트: prompts.md
   - 자주 묻는 질문: faq.md
   - 과정:
       - 과정 목록: courses/index.md

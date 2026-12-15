@@ -11,7 +11,7 @@
 참고: [Manage Scheduled Prompts for Microsoft Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts)
 
 ## 내가 넣은 내용으로 모델을 가르치나요?
-아닙니다. 문안, 답, Copilot이 찾아 읽은 업무 자료는 기반 모델 학습에 쓰이지 않습니다. 다만 대화는 기록되고 보존됩니다.
+아닙니다. 프롬프트, 답, Copilot이 찾아 읽은 업무 자료는 기반 모델 학습에 쓰이지 않습니다. 다만 대화는 기록되고 보존됩니다.
 
 참고: [Data, Privacy, and Security for Microsoft 365 Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)
 

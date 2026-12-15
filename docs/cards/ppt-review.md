@@ -10,7 +10,7 @@
 ## 해 보기
 **스킬이 보이면** 입력창의 + 를 눌러 Review this presentation을 고릅니다. 스킬은 잘 짜 둔 작업 순서를 단추로 만든 것입니다.
 
-**안 보이면** 문안으로 똑같이 합니다.
+**안 보이면** 프롬프트로 똑같이 합니다.
 
 ``` text
 이 장표를 임원 보고 전에 검토해 줘. 장마다 제목이 결론을 말하는지, 숫자가 앞뒤로 맞는지, 빠진 내용이 없는지 표로 알려 줘. 아직 고치지 마.
@@ -35,4 +35,4 @@
 ---
 참고: [Use plugins with Copilot in PowerPoint (Microsoft Support)](https://support.microsoft.com/en-us/powerpoint/copilot/use-plugins-with-copilot-in-powerpoint)
 
-마지막 확인: 문안과 정답은 연습 파일 기준 2026-12-10, 실제 화면에서 돌려 보기는 아직
+마지막 확인: 프롬프트와 정답은 연습 파일 기준 2026-12-10, 실제 화면에서 돌려 보기는 아직

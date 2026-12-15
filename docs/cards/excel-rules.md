@@ -51,4 +51,4 @@ Copilot에게 매번 "셀 병합하지 마", "쉼표 넣어 줘"라고 말하고
 ---
 참고: [New ways to customize how Copilot edits your workbooks (Microsoft)](https://techcommunity.microsoft.com/blog/excelblog/new-ways-to-customize-how-copilot-edits-your-workbooks/4527307)
 
-마지막 확인: 문안과 정답은 연습 파일 기준 2026-12-10, 실제 화면에서 돌려 보기는 아직
+마지막 확인: 프롬프트와 정답은 연습 파일 기준 2026-12-10, 실제 화면에서 돌려 보기는 아직

@@ -6,7 +6,7 @@ Copilot 기능을 외우는 곳이 아니라, **내 업무를 Copilot과 하는 
 |---|---|
 | 처음 써 본다 | [네 가지만 알면 됩니다](start/index.md) |
 | 업무 하나를 따라 해 본다 | [실습 카드](cards/index.md) |
-| 바로 쓸 문안이 필요하다 | [업무별 문안](prompts.md) |
+| 바로 쓸 프롬프트가 필요하다 | [업무별 프롬프트](prompts.md) |
 | 버튼이 안 보인다 | [화면 이름표](start/screens.md) |
 | 교육을 듣고 있다 | [과정](courses/index.md) |
 
