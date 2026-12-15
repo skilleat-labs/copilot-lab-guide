@@ -8,6 +8,7 @@
 | 자료가 여기저기 흩어져 있다 | [흩어진 자료 한 번에 찾기](find-files.md) | Copilot 앱 |
 | 회의 전에 경과와 물어볼 것을 정리하고 싶다 | [다가오는 회의 준비하기](meeting-prep.md) | Copilot 앱, Outlook |
 | 못 들어간 회의의 결정과 할 일을 알아야 한다 | [영어 회의 정리하기](meeting-recap.md) | Copilot 앱 |
+| 현황 파일을 표, 차트, 일정 그림으로 보여 주고 싶다 | [파일 하나로 표, 차트, 일정 그림 만들기](file-visual.md) | Copilot 앱 |
 | 긴 메일에서 나에게 온 요청만 보고 싶다 | [긴 메일의 경과와 요청 파악하기](mail-thread.md) | Outlook, Copilot 앱 |
 | 확정과 미확정을 섞지 않고 회신하고 싶다 | [회신 메일 쓰고 점검받기](mail-reply.md) | Copilot 앱 |
 | 인터넷에서 본 단추가 내 Outlook에 없다 | [클래식 Outlook에서 하는 법](outlook-classic.md) | Outlook |
