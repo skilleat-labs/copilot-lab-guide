@@ -15,6 +15,20 @@
 
 참고: [Data, Privacy, and Security for Microsoft 365 Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)
 
+## 모델을 꼭 바꿔야 하나요?
+아닙니다. 기본값 「자동」이면 Copilot이 질문마다 알맞은 모델을 골라 씁니다. 간단한 질문은 빠른 모델로, 어려운 질문은 깊이 생각하는 모델로 바꿔 탑니다.
+
+| 고를 것 | 언제 |
+|---|---|
+| 자동 | 대부분. 바꾸지 않아도 손해가 없습니다 |
+| 빠른 응답 | 짧고 간단한 질문을 빨리 받고 싶을 때 |
+| 깊이 생각하기 | 긴 문서 비교, 여러 자료를 엮는 일. 대신 느립니다 |
+| Claude, GPT | 글투나 정리 방식이 마음에 안 들어 다른 답을 받아 보고 싶을 때 |
+
+모델을 바꿔도 Copilot이 내 메일과 파일을 찾아 읽는 방식과 권한은 같습니다. 목록에 무엇이 보이는지는 회사 설정에 따라 다릅니다.
+
+참고: [Overview of Microsoft 365 Copilot Chat (Microsoft Learn)](https://learn.microsoft.com/en-us/copilot/overview)
+
 ## 방금 올린 파일을 Copilot이 못 찾아요
 Copilot은 미리 만들어 둔 색인으로 파일을 찾습니다. 내 OneDrive와 메일은 거의 바로 색인되지만, 팀 사이트에 새로 올린 문서는 하루쯤 걸릴 수 있습니다. 급하면 입력창의 + 로 파일을 직접 올리거나 / 로 파일을 골라 짚어 줍니다.
 
