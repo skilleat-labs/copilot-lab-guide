@@ -30,9 +30,23 @@ nav:
       - 네 가지만 알면 됩니다: start/index.md
       - 처음 써 볼 때 해 볼 것: start/try.md
       - 지침 예시: start/instructions.md
+      - 앱마다 이렇게 움직입니다: start/apps.md
       - 화면 이름표: start/screens.md
   - 실습 카드:
       - 카드 목록: cards/index.md
+      - 파일 받아서 OneDrive에 올리기: cards/onedrive-upload.md
+      - Excel:
+          - 표 정리하기: cards/excel-clean.md
+          - 파일에 규칙 넣기: cards/excel-rules.md
+          - 두 시트 비교하기: cards/excel-compare.md
+          - 대시보드 만들기: cards/excel-dashboard.md
+      - Word:
+          - 양식 채우기: cards/word-fill.md
+          - 문서 두 개 대조하기: cards/doc-compare.md
+          - Word 팁: cards/word-tips.md
+      - PowerPoint:
+          - 보고 장표 만들기: cards/ppt-report.md
+          - 보고 전에 점검받기: cards/ppt-review.md
       - 하루 시작:
           - 아침 브리핑 받기: cards/morning-brief.md
           - 흩어진 자료 한 번에 찾기: cards/find-files.md
@@ -50,22 +64,7 @@ nav:
   - 과정:
       - 과정 목록: courses/index.md
       - 회의와 메일: courses/meetings-and-mail.md
-
-# 12/15 회의와 메일 과정 동안 문서와 데이터(B) 쪽을 숨긴다. 12/17 전에 이 커밋을 git revert 한다.
-exclude_docs: |
-  courses/docs-and-data.md
-  cards/onedrive-upload.md
-  cards/excel-*.md
-  cards/word-*.md
-  cards/doc-compare.md
-  cards/ppt-*.md
-  start/apps.md
-  files/*.zip
-  files/검사장비_*.xlsx
-  files/계약서_초안.docx
-  files/표준계약조건.docx
-  files/시방서_양식.docx
-  files/보고_양식.pptx
+      - 문서와 데이터: courses/docs-and-data.md
 
 markdown_extensions:
   - admonition
