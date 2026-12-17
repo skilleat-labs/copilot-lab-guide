@@ -63,8 +63,8 @@ nav:
   - 자주 묻는 질문: faq.md
   - 과정:
       - 과정 목록: courses/index.md
-      - 회의와 메일: courses/meetings-and-mail.md
-      - 문서와 데이터: courses/docs-and-data.md
+      - 1일차. 회의와 메일: courses/meetings-and-mail.md
+      - 2일차. 문서와 데이터: courses/docs-and-data.md
 
 markdown_extensions:
   - admonition
