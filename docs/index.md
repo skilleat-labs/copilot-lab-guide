@@ -6,8 +6,10 @@ Copilot 기능을 외우는 곳이 아니라, **내 업무를 Copilot과 하는 
 
 | 과정 | 다루는 것 | 들어가기 |
 |---|---|---|
-| **1일차. 회의와 메일** | 하루 시작, Teams, Outlook | [1일차 실습 열기](courses/meetings-and-mail.md){ .md-button .md-button--primary } |
-| **2일차. 문서와 데이터** | Excel, Word, PowerPoint | [2일차 실습 열기](courses/docs-and-data.md){ .md-button .md-button--primary } |
+| **기본 1일차. 회의와 메일** | 하루 시작, Teams, Outlook | [1일차 실습 열기](courses/meetings-and-mail.md){ .md-button .md-button--primary } |
+| **기본 2일차. 문서와 데이터** | Excel, Word, PowerPoint | [2일차 실습 열기](courses/docs-and-data.md){ .md-button .md-button--primary } |
+| **심화 1일차. 스킬** | 반복 업무를 저장해 다시 쓰기 | [심화 1일차 열기](courses/skills.md){ .md-button .md-button--primary } |
+| **심화 2일차. 에이전트** | 자료에 답하는 나만의 Copilot 만들기 | [심화 2일차 열기](courses/agents.md){ .md-button .md-button--primary } |
 
 ## 혼자 찾아본다면
 

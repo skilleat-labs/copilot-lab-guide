@@ -23,5 +23,11 @@
 | 문서를 보고 장표로 바꿔야 한다 | [보고 장표 만들기](ppt-report.md) | PowerPoint |
 | 보고 전에 점검하고 싶다 | [장표 점검받기](ppt-review.md) | PowerPoint |
 | 회의에 늦게 들어갔다 | [늦은 회의 따라잡기](teams-catchup.md) | Teams |
+| 양식이 다른 일정표 여러 개를 매주 확인한다 | [여러 프로젝트 일정표 점검하기](schedule-weekly.md) | Copilot 앱 |
+| 매주 같은 프롬프트를 다시 쓰고 있다 | [잘 된 순서를 스킬로 저장하기](skill-make.md) | Copilot 앱 |
+| 단가표에서 값을 하나씩 찾아 합친다 | [예상원가 취합하기](cost-sum.md) | Excel |
+| 조사 결과가 맞는지 확인하는 데 오래 걸린다 | [조사 결과의 출처와 오류 확인하기](research-check.md) | Copilot 앱 |
+| 같은 질문을 자주 받는다 | [규정에 답하는 에이전트 만들기](agent-make.md) | Copilot 앱 |
+| 만든 에이전트가 틀리게 답한다 | [틀린 답을 찾아 지침 고치기](agent-fix.md) | Copilot 앱 |
 
 연습 파일의 회사와 사람, 숫자는 모두 가상입니다.

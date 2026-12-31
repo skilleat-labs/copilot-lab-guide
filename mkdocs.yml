@@ -31,6 +31,7 @@ nav:
       - 처음 써 볼 때 해 볼 것: start/try.md
       - 지침 예시: start/instructions.md
       - 앱마다 이렇게 움직입니다: start/apps.md
+      - 스킬과 에이전트: start/skill-agent.md
       - 화면 이름표: start/screens.md
   - 실습 카드:
       - 카드 목록: cards/index.md
@@ -59,18 +60,29 @@ nav:
           - 긴 메일의 경과와 요청 파악하기: cards/mail-thread.md
           - 회신 메일 쓰고 점검받기: cards/mail-reply.md
           - 클래식 Outlook에서 하는 법: cards/outlook-classic.md
+      - 심화 스킬:
+          - 여러 프로젝트 일정표 점검하기: cards/schedule-weekly.md
+          - 잘 된 순서를 스킬로 저장하기: cards/skill-make.md
+          - 예상원가 취합하기: cards/cost-sum.md
+      - 심화 에이전트:
+          - 조사 결과 확인하기: cards/research-check.md
+          - 규정에 답하는 에이전트 만들기: cards/agent-make.md
+          - 틀린 답을 찾아 지침 고치기: cards/agent-fix.md
   - 업무별 프롬프트: prompts.md
   - 자주 묻는 질문: faq.md
   - 과정:
       - 과정 목록: courses/index.md
       - 1일차. 회의와 메일: courses/meetings-and-mail.md
       - 2일차. 문서와 데이터: courses/docs-and-data.md
+      - 심화 1일차. 스킬: courses/skills.md
+      - 심화 2일차. 에이전트: courses/agents.md
 
 markdown_extensions:
   - admonition
   - tables
   - attr_list
   - pymdownx.superfences
+  - pymdownx.details
   - toc:
       permalink: true
       slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}

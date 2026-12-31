@@ -4,3 +4,5 @@
 
 - [1일차. 회의와 메일](meetings-and-mail.md)
 - [2일차. 문서와 데이터](docs-and-data.md)
+- [심화 1일차. 반복 업무를 스킬로 만들기](skills.md)
+- [심화 2일차. 나만의 업무 에이전트 만들기](agents.md)
