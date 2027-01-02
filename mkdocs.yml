@@ -13,7 +13,6 @@ theme:
     accent: blue
   features:
     - navigation.tabs
-    - navigation.sections
     - navigation.top
     - navigation.footer
     - navigation.indexes
@@ -33,49 +32,52 @@ nav:
       - 앱마다 이렇게 움직입니다: start/apps.md
       - 스킬과 에이전트: start/skill-agent.md
       - 화면 이름표: start/screens.md
-  - 실습 카드:
-      - 카드 목록: cards/index.md
-      - 파일 받아서 OneDrive에 올리기: cards/onedrive-upload.md
-      - Excel:
-          - 표 정리하기: cards/excel-clean.md
-          - 파일에 규칙 넣기: cards/excel-rules.md
-          - 두 시트 비교하기: cards/excel-compare.md
-          - 대시보드 만들기: cards/excel-dashboard.md
-      - Word:
-          - 양식 채우기: cards/word-fill.md
-          - 문서 두 개 대조하기: cards/doc-compare.md
-          - Word 팁: cards/word-tips.md
-      - PowerPoint:
-          - 보고 장표 만들기: cards/ppt-report.md
-          - 보고 전에 점검받기: cards/ppt-review.md
-      - 하루 시작:
-          - 아침 브리핑 받기: cards/morning-brief.md
-          - 흩어진 자료 한 번에 찾기: cards/find-files.md
-          - 파일로 표, 차트, 일정 그림: cards/file-visual.md
-      - Teams:
-          - 다가오는 회의 준비하기: cards/meeting-prep.md
-          - 영어 회의 정리하기: cards/meeting-recap.md
-          - 늦은 회의 따라잡기: cards/teams-catchup.md
-      - Outlook:
-          - 긴 메일의 경과와 요청 파악하기: cards/mail-thread.md
-          - 회신 메일 쓰고 점검받기: cards/mail-reply.md
-          - 클래식 Outlook에서 하는 법: cards/outlook-classic.md
-      - 심화 스킬:
+  - 입문:
+      - 1일차. 회의와 메일:
+          - courses/meetings-and-mail.md
+          - 하루 시작:
+              - 아침 브리핑 받기: cards/morning-brief.md
+              - 흩어진 자료 한 번에 찾기: cards/find-files.md
+              - 파일로 표, 차트, 일정 그림: cards/file-visual.md
+          - Teams:
+              - 다가오는 회의 준비하기: cards/meeting-prep.md
+              - 영어 회의 정리하기: cards/meeting-recap.md
+              - 늦은 회의 따라잡기: cards/teams-catchup.md
+          - Outlook:
+              - 긴 메일의 경과와 요청 파악하기: cards/mail-thread.md
+              - 회신 메일 쓰고 점검받기: cards/mail-reply.md
+              - 클래식 Outlook에서 하는 법: cards/outlook-classic.md
+      - 2일차. 문서와 데이터:
+          - courses/docs-and-data.md
+          - 파일 받아서 OneDrive에 올리기: cards/onedrive-upload.md
+          - Excel:
+              - 표 정리하기: cards/excel-clean.md
+              - 파일에 규칙 넣기: cards/excel-rules.md
+              - 두 시트 비교하기: cards/excel-compare.md
+              - 대시보드 만들기: cards/excel-dashboard.md
+          - Word:
+              - 양식 채우기: cards/word-fill.md
+              - 문서 두 개 대조하기: cards/doc-compare.md
+              - Word 팁: cards/word-tips.md
+          - PowerPoint:
+              - 보고 장표 만들기: cards/ppt-report.md
+              - 보고 전에 점검받기: cards/ppt-review.md
+  - 심화:
+      - 심화 1일차. 스킬:
+          - courses/skills.md
           - 여러 프로젝트 일정표 점검하기: cards/schedule-weekly.md
           - 잘 된 순서를 스킬로 저장하기: cards/skill-make.md
           - 예상원가 취합하기: cards/cost-sum.md
-      - 심화 에이전트:
+      - 심화 2일차. 에이전트:
+          - courses/agents.md
           - 조사 결과 확인하기: cards/research-check.md
           - 규정에 답하는 에이전트 만들기: cards/agent-make.md
           - 틀린 답을 찾아 지침 고치기: cards/agent-fix.md
-  - 업무별 프롬프트: prompts.md
-  - 자주 묻는 질문: faq.md
-  - 과정:
+  - 참고:
       - 과정 목록: courses/index.md
-      - 1일차. 회의와 메일: courses/meetings-and-mail.md
-      - 2일차. 문서와 데이터: courses/docs-and-data.md
-      - 심화 1일차. 스킬: courses/skills.md
-      - 심화 2일차. 에이전트: courses/agents.md
+      - 카드 목록: cards/index.md
+      - 업무별 프롬프트: prompts.md
+      - 자주 묻는 질문: faq.md
 
 markdown_extensions:
   - admonition
